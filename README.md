@@ -1,5 +1,9 @@
 # Ask Mikvah AI
 
+[View the architecture presentation (PDF, 5 slides)](https://github.com/gmeins/ask-mikvah-ai-case-study/releases/download/architecture-v1/Ask-Mikvah-Architecture.pdf)
+
+The slides trace a bilingual shopping conversation through Shopify and Cloudflare Workers, compare local and AI replies, and show how I investigated failed product checks and slow responses.
+
 Bilingual shopping assistance for a Shopify storefront
 
 **Germán Meins · Internship project**
